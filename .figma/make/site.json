@@ -1,0 +1,10 @@
+{
+  "description": "Explore SushiBall’s ocean-inspired restaurant site to browse sushi, build an order, discover locations, and download the menu as a PDF.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
